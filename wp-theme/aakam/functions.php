@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AAKAM_VERSION', '1.4.0' );
+define( 'AAKAM_VERSION', '1.5.0' );
 define( 'AAKAM_DIR', get_template_directory() );
 define( 'AAKAM_URI', get_template_directory_uri() );
 
@@ -18,3 +18,4 @@ require AAKAM_DIR . '/inc/post-types.php';
 require AAKAM_DIR . '/inc/contact-form.php';
 require AAKAM_DIR . '/inc/template-tags.php';
 require AAKAM_DIR . '/inc/seed.php';
+require AAKAM_DIR . '/inc/migrate.php';

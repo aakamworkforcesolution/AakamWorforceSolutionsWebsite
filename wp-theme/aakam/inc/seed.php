@@ -159,7 +159,7 @@ function aakam_seed() {
 	update_option( 'default_comment_status', 'closed' );
 	update_option( 'default_ping_status', 'closed' );
 	if ( 'Just another WordPress site' === get_option( 'blogdescription' ) || '' === get_option( 'blogdescription' ) ) {
-		update_option( 'blogdescription', 'Recruitment, Staffing, Training & HR Consulting in Chennai' );
+		update_option( 'blogdescription', 'B2B Services, Recruitment, Training & HRMS Software in Chennai' );
 	}
 
 	// Services.

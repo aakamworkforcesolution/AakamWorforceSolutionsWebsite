@@ -18,29 +18,12 @@ get_header();
 <div class="hero-full-grid">
 <div>
 <?php if ( aakam_opt( 'hero_badge' ) ) : ?><span class="hero-badge"><?php echo esc_html( aakam_opt( 'hero_badge' ) ); ?></span><?php endif; ?>
-<h1><?php echo esc_html( aakam_opt( 'hero_before' ) ); ?> <span class="gold"><?php echo esc_html( aakam_opt( 'hero_gold' ) ); ?></span><br><?php echo esc_html( trim( aakam_opt( 'hero_after' ) ) ); ?></h1>
+<h1><?php echo esc_html( aakam_opt( 'hero_before' ) ); ?> <span class="gold"><?php echo esc_html( aakam_opt( 'hero_gold' ) ); ?></span> <?php echo esc_html( trim( aakam_opt( 'hero_after' ) ) ); ?></h1>
 <?php if ( aakam_opt( 'hero_lead' ) ) : ?><p class="lead"><?php echo esc_html( aakam_opt( 'hero_lead' ) ); ?></p><?php endif; ?>
 <div class="btn-row">
 <?php if ( aakam_opt( 'hero_btn1' ) ) : ?><a class="btn btn-gold" href="<?php echo esc_url( aakam_link( aakam_opt( 'hero_btn1_url' ) ) ); ?>"><?php echo esc_html( aakam_opt( 'hero_btn1' ) ); ?></a><?php endif; ?>
 <?php if ( aakam_opt( 'hero_btn2' ) ) : ?><a class="btn btn-ghost" href="<?php echo esc_url( aakam_link( aakam_opt( 'hero_btn2_url' ) ) ); ?>"><?php echo esc_html( aakam_opt( 'hero_btn2' ) ); ?></a><?php endif; ?>
 </div>
-</div>
-</div>
-</section>
-
-<section class="container section-sm" style="padding-top:24px">
-<div class="grid grid-3">
-<div class="tile tile-gold" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:180px">
-<span style="font-size:15px;font-weight:800;letter-spacing:.01em"><?php echo esc_html( aakam_opt( 'stat_label' ) ); ?></span><span class="stat-big"><?php echo esc_html( aakam_opt( 'stat_value' ) ); ?></span>
-</div>
-<div class="tile tile-white" style="display:flex;flex-direction:column;gap:14px;min-height:180px">
-<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#6B3A44"><?php esc_html_e( 'Who we serve', 'aakam' ); ?></span>
-<div class="chips"><?php foreach ( array_filter( array_map( 'trim', explode( ',', aakam_opt( 'serve_list' ) ) ) ) as $who ) : ?><span class="chip"><?php echo esc_html( $who ); ?></span><?php endforeach; ?></div>
-</div>
-<div class="tile tile-deep" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:180px">
-<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#845A00"><?php esc_html_e( 'Talk to a consultant', 'aakam' ); ?></span>
-<a href="tel:<?php echo esc_attr( aakam_tel() ); ?>" style="color:#4A0F1E;font-size:20px;font-weight:700;text-decoration:none"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a>
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px"><a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a><?php aakam_social_row(); ?></div>
 </div>
 </div>
 </section>
@@ -108,7 +91,7 @@ $ld = array(
 		'logo'      => AAKAM_URI . '/assets/images/logo-name.webp',
 		'telephone' => aakam_tel(),
 		'email'     => aakam_opt( 'email' ),
-		'address'   => array( '@type' => 'PostalAddress', 'addressLocality' => 'Chennai', 'addressRegion' => 'Tamil Nadu', 'addressCountry' => 'IN' ),
+		'address'   => array( '@type' => 'PostalAddress', 'streetAddress' => '5/6, Bharathi Salai, Andavar Nagar, Ramapuram', 'addressLocality' => 'Chennai', 'postalCode' => '600089', 'addressRegion' => 'Tamil Nadu', 'addressCountry' => 'IN' ),
 		'areaServed' => 'IN',
 		'sameAs'    => array_values( array_filter( array( aakam_opt( 'linkedin' ), aakam_opt( 'instagram' ) ) ) ),
 	),

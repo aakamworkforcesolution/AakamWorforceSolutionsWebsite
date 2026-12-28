@@ -13,6 +13,5 @@ aakam_page_hero( $badge ? $badge : __( 'Blog', 'aakam' ), $title, $lead );
 
 get_template_part( 'template-parts/post-grid' );
 
-aakam_cta_band( __( 'Need help with hiring or HR? Talk to our team.', 'aakam' ) );
 
 get_footer();

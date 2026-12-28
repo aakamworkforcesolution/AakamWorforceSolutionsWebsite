@@ -59,11 +59,11 @@ function aakam_seed_content() {
 
 <!-- wp:group {"className":""} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Compliance-first HR consulting</h3>
+<h3 class="wp-block-heading">Smart HRMS software</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Expert guidance on PF, ESI, labour law and HR policies.</p>
+<p>One system for employee records, attendance, leave and payroll.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -166,7 +166,7 @@ AAKAM ),
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 AAKAM ),
-			array( 'slug' => 'gallery', 'title' => 'Gallery', 'heading' => 'Our services in action.', 'excerpt' => 'Training sessions, hiring drives and client work across Tamil Nadu.', 'badge' => 'Gallery', 'content' => '{{GALLERY}}' ),
+			array( 'slug' => 'gallery', 'title' => 'Gallery', 'heading' => 'Our services in action.', 'excerpt' => 'Training sessions, hiring drives and client work across Tamil Nadu.', 'badge' => 'Gallery', 'hide_cta' => true, 'content' => '{{GALLERY}}' ),
 			array( 'slug' => 'about', 'title' => 'About Us', 'heading' => 'Building bridges between talent and opportunity.', 'excerpt' => 'A Chennai-based workforce partner helping organisations and individuals grow together.', 'badge' => 'Our story', 'content' => <<<'AAKAM'
 <!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"width":"66.66%"} -->
@@ -180,7 +180,7 @@ AAKAM ),
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Aakam Workforce Solution is a Chennai-based workforce management company dedicated to helping businesses and individuals thrive through recruitment, training, HR consulting and business operations support.</p>
+<p>Aakam Workforce Solution is a Chennai-based workforce management company dedicated to helping businesses and individuals thrive through B2B services, recruitment, training, HRMS software and business operations support.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -314,7 +314,7 @@ AAKAM ),
 			array( 'slug' => 'privacy-policy', 'title' => 'Privacy Policy', 'heading' => '', 'excerpt' => 'Last updated: August 13, 2026', 'badge' => 'Legal', 'content' => <<<'AAKAM'
 <!-- wp:group {"className":"is-style-tile-white aakam-prose"} -->
 <div class="wp-block-group is-style-tile-white aakam-prose"><!-- wp:paragraph -->
-<p>Aakam Workforce Solution ("Aakam," "we," "our," or "us") respects your privacy and is committed to protecting the personal information you provide through our website and services. This Privacy Policy explains how we collect, use, store, and protect your information when you visit our website, contact us, apply for job opportunities, register for training programs, or use our recruitment, staffing, HR consulting, and business support services.</p>
+<p>Aakam Workforce Solution ("Aakam," "we," "our," or "us") respects your privacy and is committed to protecting the personal information you provide through our website and services. This Privacy Policy explains how we collect, use, store, and protect your information when you visit our website, contact us, apply for job opportunities, register for training programs, or use our B2B services, recruitment, staffing, HRMS software and business support services.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -379,7 +379,7 @@ AAKAM ),
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Respond to business enquiries</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Provide HR consulting and business support services</li>
+<li>Provide HRMS software and business support services</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>Register and manage training participants</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
@@ -524,7 +524,7 @@ AAKAM ),
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Aakam Workforce Solution<br><a href="mailto:info@aakamworkforcesolution.com">info@aakamworkforcesolution.com</a><br><a href="tel:+919629402221">+91 96294 02221</a><br>Chennai, Tamil Nadu, India</p>
+<p>Aakam Workforce Solution<br><a href="mailto:info@aakamworkforcesolution.com">info@aakamworkforcesolution.com</a><br><a href="tel:+919629402221">+91 96294 02221</a><br>5/6, Bharathi Salai, Andavar Nagar, Ramapuram, Chennai - 600089</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 AAKAM, 'hide_cta' => true ),
@@ -532,10 +532,14 @@ AAKAM, 'hide_cta' => true ),
 		'gallery' => array(
 			array( 'file' => 'gallery-recruitment.webp', 'alt' => 'Recruitment consultants reviewing candidate files with a client team', 'caption' => 'Recruitment & Staffing' ),
 			array( 'file' => 'gallery-training.webp', 'alt' => 'Trainer leading a corporate training session', 'caption' => 'Training Programs' ),
-			array( 'file' => 'gallery-hr-consulting.webp', 'alt' => 'HR consultant preparing policy documents on a laptop', 'caption' => 'HR Consulting' ),
+			array( 'file' => 'gallery-hr-consulting.webp', 'alt' => 'HR team managing employee records on a laptop', 'caption' => 'HRMS Software' ),
 			array( 'file' => 'gallery-operations.webp', 'alt' => 'Business operations and compliance concept', 'caption' => 'Business Operations' ),
 		),
 		'services' => array(
+			array( 'title' => 'B2B Services', 'slug' => 'b2b-services', 'icon' => 'building', 'color' => 'light', 'text' => 'Workforce and back-office support for companies, delivered under one business agreement.', 'items' => 'Manpower outsourcing
+Payroll processing
+Back-office support
+Vendor & contract staffing management', 'cta' => 'Discuss a partnership' ),
 			array( 'title' => 'Recruitment & Staffing', 'slug' => 'recruitment-staffing', 'icon' => 'people', 'color' => 'wine', 'text' => 'Screened, job-ready candidates from our Tamil Nadu and pan-India network — for one role or a hundred.', 'items' => 'Permanent recruitment
 Contract staffing
 Bulk hiring
@@ -546,10 +550,11 @@ Recruitment process outsourcing (RPO)', 'cta' => 'Request talent' ),
 Soft skills & leadership
 Interview & employability skills
 Customised programs', 'cta' => 'Plan a training batch' ),
-			array( 'title' => 'HR Consulting', 'slug' => 'hr-consulting', 'icon' => 'shield', 'color' => 'deep', 'text' => 'Compliance-first guidance on PF, ESI and labour law, plus the policies and systems to manage your people well.', 'items' => 'HR policies & SOPs
-Performance management
-Employee engagement
-HR compliance support', 'cta' => 'Book a consultation' ),
+			array( 'title' => 'HRMS Software', 'slug' => 'hrms-software', 'icon' => 'monitor', 'color' => 'deep', 'text' => 'One easy system to manage employee records, attendance, leave, payroll and performance.', 'items' => 'Employee records
+Attendance & leave
+Payroll processing
+Performance tracking
+Employee self-service', 'cta' => 'Book a demo' ),
 			array( 'title' => 'Business Operations', 'slug' => 'business-operations', 'icon' => 'chart', 'color' => 'blush', 'text' => 'Make day-to-day operations measurable and efficient, from reporting to workforce planning.', 'items' => 'Process optimisation
 MIS & dashboard reporting
 KPI & SLA monitoring
@@ -558,14 +563,10 @@ Workforce planning', 'cta' => 'Talk to us' ),
 Organisation structure
 Startup & SME advisory
 Growth & expansion support', 'cta' => 'Book a consultation' ),
-			array( 'title' => 'B2B Services', 'slug' => 'b2b-services', 'icon' => 'building', 'color' => 'light', 'text' => 'Workforce and back-office support for companies, delivered under one business agreement.', 'items' => 'Manpower outsourcing
-Payroll processing
-Back-office support
-Vendor & contract staffing management', 'cta' => 'Discuss a partnership' ),
 		),
 		'faqs' => array(
-			array( 'cat' => 'general', 'q' => 'What is Aakam Workforce Solution?', 'a' => '<p>Aakam Workforce Solution is a professional workforce and business services company providing Recruitment &amp; Staffing, Training &amp; Skill Development, HR Consulting and Business Operations Consulting services.</p>' ),
-			array( 'cat' => 'general', 'q' => 'What services does Aakam Workforce Solution provide?', 'a' => '<p>Our key services include:</p><ul><li>Permanent Recruitment</li><li>Contract Staffing</li><li>Bulk Hiring</li><li>Campus Hiring</li><li>Recruitment Process Outsourcing (RPO)</li><li>HR Consulting</li><li>Employee Training &amp; Skill Development</li><li>Workforce &amp; Operations Management</li><li>MIS Reporting</li><li>Productivity &amp; Performance Support</li><li>Business Operations Consulting</li></ul>' ),
+			array( 'cat' => 'general', 'q' => 'What is Aakam Workforce Solution?', 'a' => '<p>Aakam Workforce Solution is a professional workforce and business services company providing B2B Services, Recruitment &amp; Staffing, Training &amp; Skill Development, HRMS Software and Business Operations Consulting services.</p>' ),
+			array( 'cat' => 'general', 'q' => 'What services does Aakam Workforce Solution provide?', 'a' => '<p>Our key services include:</p><ul><li>B2B Services</li><li>Permanent Recruitment</li><li>Contract Staffing</li><li>Bulk Hiring</li><li>Campus Hiring</li><li>Recruitment Process Outsourcing (RPO)</li><li>HRMS Software</li><li>Employee Training &amp; Skill Development</li><li>Workforce &amp; Operations Management</li><li>MIS Reporting</li><li>Productivity &amp; Performance Support</li><li>Business Operations Consulting</li></ul>' ),
 			array( 'cat' => 'jobs', 'q' => 'What information should I include in my resume?', 'a' => '<p>We recommend including:</p><ul><li>Contact details</li><li>Educational qualifications</li><li>Work experience</li><li>Technical and professional skills</li><li>Certifications</li><li>Current location</li><li>Preferred location</li><li>Notice period</li><li>Relevant achievements</li></ul>' ),
 			array( 'cat' => 'jobs', 'q' => 'Will my resume be shared with companies?', 'a' => '<p>Where appropriate, your professional profile may be shared with prospective employers or clients for suitable recruitment opportunities. Your information is handled in accordance with our <a href="/privacy-policy/">Privacy Policy</a>.</p>' ),
 			array( 'cat' => 'contact', 'q' => 'How can I contact Aakam Workforce Solution?', 'a' => '<p>You can reach us through our <a href="/contact/">Contact page</a>, by email at <a href="mailto:info@aakamworkforcesolution.com">info@aakamworkforcesolution.com</a>, by phone or WhatsApp on <a href="tel:+919629402221">+91 96294 02221</a>, or through the enquiry form.</p>' ),

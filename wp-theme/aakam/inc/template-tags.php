@@ -209,6 +209,7 @@ function aakam_faq_section() {
 				<a class="btn btn-gold" href="tel:<?php echo esc_attr( aakam_tel() ); ?>"><?php echo esc_html( sprintf( __( 'Call %s', 'aakam' ), aakam_opt( 'phone' ) ) ); ?></a>
 				<a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a>
 				<a href="mailto:<?php echo esc_attr( aakam_opt( 'email' ) ); ?>" style="color:#4A0F1E;font-size:14px;text-align:center"><?php echo esc_html( aakam_opt( 'email' ) ); ?></a>
+				<?php if ( aakam_opt( 'office' ) ) : ?><p style="font-size:13px;line-height:1.5;color:#6B3A44;text-align:center"><?php echo esc_html( aakam_opt( 'office' ) ); ?></p><?php endif; ?>
 				<?php aakam_social_row(); ?>
 			</aside>
 		</div>
