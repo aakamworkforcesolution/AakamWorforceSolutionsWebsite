@@ -27,7 +27,7 @@ while ( have_posts() ) :
 <div id="form-msg" class="form-msg field-full" role="status" aria-live="polite"></div>
 <button class="btn btn-wine field-full" type="submit" style="min-height:46px"><?php esc_html_e( 'Send message', 'aakam' ); ?></button>
 <?php $privacy = get_privacy_policy_url(); if ( $privacy ) : ?>
-<p class="field-full" style="font-size:13px;color:#E3C9CF"><?php printf( wp_kses_post( __( 'By sending this form you agree to our <a href="%s">Privacy Policy</a>.', 'aakam' ) ), esc_url( $privacy ) ); ?></p>
+<p class="field-full" style="font-size:13px;color:#6B3A44"><?php printf( wp_kses_post( __( 'By sending this form you agree to our <a href="%s">Privacy Policy</a>.', 'aakam' ) ), esc_url( $privacy ) ); ?></p>
 <?php endif; ?>
 </form>
 <div class="contact-list" style="flex:1 1 340px">

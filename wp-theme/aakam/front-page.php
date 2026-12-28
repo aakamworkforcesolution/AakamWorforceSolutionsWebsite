@@ -34,12 +34,12 @@ get_header();
 <span style="font-size:15px;font-weight:800;letter-spacing:.01em"><?php echo esc_html( aakam_opt( 'stat_label' ) ); ?></span><span class="stat-big"><?php echo esc_html( aakam_opt( 'stat_value' ) ); ?></span>
 </div>
 <div class="tile tile-white" style="display:flex;flex-direction:column;gap:14px;min-height:180px">
-<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#E3C9CF"><?php esc_html_e( 'Who we serve', 'aakam' ); ?></span>
+<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#6B3A44"><?php esc_html_e( 'Who we serve', 'aakam' ); ?></span>
 <div class="chips"><?php foreach ( array_filter( array_map( 'trim', explode( ',', aakam_opt( 'serve_list' ) ) ) ) as $who ) : ?><span class="chip"><?php echo esc_html( $who ); ?></span><?php endforeach; ?></div>
 </div>
 <div class="tile tile-deep" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:180px">
-<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#F5C518"><?php esc_html_e( 'Talk to a consultant', 'aakam' ); ?></span>
-<a href="tel:<?php echo esc_attr( aakam_tel() ); ?>" style="color:#FFFFFF;font-size:20px;font-weight:700;text-decoration:none"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a>
+<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#845A00"><?php esc_html_e( 'Talk to a consultant', 'aakam' ); ?></span>
+<a href="tel:<?php echo esc_attr( aakam_tel() ); ?>" style="color:#4A0F1E;font-size:20px;font-weight:700;text-decoration:none"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px"><a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a><?php aakam_social_row(); ?></div>
 </div>
 </div>
@@ -89,9 +89,9 @@ if ( $latest->have_posts() ) :
 
 <section class="container section">
 <div class="grid grid-3">
-<a class="tile tile-white" href="<?php echo esc_url( aakam_page_url( 'gallery' ) ); ?>" style="text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:170px"><span class="eyebrow"><?php esc_html_e( 'Gallery', 'aakam' ); ?></span><span style="font-size:24px;font-weight:800;color:#FFFFFF"><?php esc_html_e( 'See our services in action', 'aakam' ); ?></span><span style="margin-top:auto;font-weight:800"><?php esc_html_e( 'View gallery →', 'aakam' ); ?></span></a>
-<a class="tile tile-white" href="<?php echo esc_url( aakam_page_url( 'about' ) ); ?>" style="text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:170px"><span class="eyebrow"><?php esc_html_e( 'About us', 'aakam' ); ?></span><span style="font-size:24px;font-weight:800;color:#FFFFFF"><?php esc_html_e( 'Our story, mission and values', 'aakam' ); ?></span><span style="margin-top:auto;font-weight:800"><?php esc_html_e( 'Read more →', 'aakam' ); ?></span></a>
-<a class="tile tile-wine" href="<?php echo esc_url( aakam_page_url( 'contact' ) ); ?>" style="text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:170px"><span class="eyebrow" style="color:#F5C518"><?php esc_html_e( 'Contact', 'aakam' ); ?></span><span style="font-size:24px;font-weight:800;color:#FFFFFF"><?php esc_html_e( 'Have a role to fill?', 'aakam' ); ?></span><span style="margin-top:auto;font-weight:800;color:#F5C518"><?php esc_html_e( 'Get in touch →', 'aakam' ); ?></span></a>
+<a class="tile tile-white" href="<?php echo esc_url( aakam_page_url( 'gallery' ) ); ?>" style="text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:170px"><span class="eyebrow"><?php esc_html_e( 'Gallery', 'aakam' ); ?></span><span style="font-size:24px;font-weight:800;color:#4A0F1E"><?php esc_html_e( 'See our services in action', 'aakam' ); ?></span><span style="margin-top:auto;font-weight:800"><?php esc_html_e( 'View gallery →', 'aakam' ); ?></span></a>
+<a class="tile tile-white" href="<?php echo esc_url( aakam_page_url( 'about' ) ); ?>" style="text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:170px"><span class="eyebrow"><?php esc_html_e( 'About us', 'aakam' ); ?></span><span style="font-size:24px;font-weight:800;color:#4A0F1E"><?php esc_html_e( 'Our story, mission and values', 'aakam' ); ?></span><span style="margin-top:auto;font-weight:800"><?php esc_html_e( 'Read more →', 'aakam' ); ?></span></a>
+<a class="tile tile-wine" href="<?php echo esc_url( aakam_page_url( 'contact' ) ); ?>" style="text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:170px"><span class="eyebrow" style="color:#845A00"><?php esc_html_e( 'Contact', 'aakam' ); ?></span><span style="font-size:24px;font-weight:800;color:#4A0F1E"><?php esc_html_e( 'Have a role to fill?', 'aakam' ); ?></span><span style="margin-top:auto;font-weight:800;color:#845A00"><?php esc_html_e( 'Get in touch →', 'aakam' ); ?></span></a>
 </div>
 </section>
 

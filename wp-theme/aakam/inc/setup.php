@@ -20,6 +20,8 @@ add_action( 'after_setup_theme', function () {
 
 	add_theme_support( 'editor-color-palette', array(
 		array( 'name' => 'Brown', 'slug' => 'brown', 'color' => '#4A0F1E' ),
+		array( 'name' => 'Cream', 'slug' => 'cream', 'color' => '#FBF5F1' ),
+		array( 'name' => 'Dark gold', 'slug' => 'gold-dark', 'color' => '#845A00' ),
 		array( 'name' => 'Card brown', 'slug' => 'card', 'color' => '#5A1626' ),
 		array( 'name' => 'Dark brown', 'slug' => 'brown-dark', 'color' => '#2E0811' ),
 		array( 'name' => 'Yellow', 'slug' => 'yellow', 'color' => '#F5C518' ),
@@ -80,7 +82,7 @@ add_action( 'wp_head', function () {
 		echo '<link rel="icon" type="image/png" sizes="32x32" href="' . esc_url( AAKAM_URI . '/assets/images/favicon-32.png' ) . '">' . "\n";
 		echo '<link rel="apple-touch-icon" href="' . esc_url( AAKAM_URI . '/assets/images/apple-touch-icon.png' ) . '">' . "\n";
 	}
-	echo '<meta name="theme-color" content="#4A0F1E">' . "\n";
+	echo '<meta name="theme-color" content="#FFFFFF">' . "\n";
 }, 5 );
 
 // Google Analytics (GA4) — ID set in Customizer.
