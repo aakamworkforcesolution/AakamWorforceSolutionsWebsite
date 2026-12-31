@@ -15,6 +15,10 @@ add_action( 'init', function () {
 		update_option( 'aakam_content_version', 150 ); // Set first so a slow request cannot run it twice.
 		aakam_migrate_150();
 	}
+	if ( $done < 160 ) {
+		update_option( 'aakam_content_version', 160 );
+		aakam_migrate_160();
+	}
 }, 20 );
 
 /**
@@ -86,5 +90,22 @@ function aakam_migrate_150() {
 	// Site tagline (browser tab and search results).
 	if ( 'Recruitment, Staffing, Training & HR Consulting in Chennai' === html_entity_decode( get_option( 'blogdescription' ) ) ) {
 		update_option( 'blogdescription', 'B2B Services, Recruitment, Training & HRMS Software in Chennai' );
+	}
+}
+
+/**
+ * 1.6.0: only B2B, Recruitment and HRMS on the Home page,
+ * and HRMS Software gets its new name.
+ */
+function aakam_migrate_160() {
+	foreach ( array( 'training-programs', 'business-operations', 'business-consulting' ) as $slug ) {
+		$s = aakam_find( $slug, 'aakam_service' );
+		if ( $s ) {
+			update_post_meta( $s->ID, '_aakam_hide_home', '1' );
+		}
+	}
+	$hrms = aakam_find( 'hrms-software', 'aakam_service' );
+	if ( $hrms && 'HRMS Software' === $hrms->post_title ) {
+		wp_update_post( array( 'ID' => $hrms->ID, 'post_title' => 'HRMS | CRM | Operations Tracking Software' ) );
 	}
 }

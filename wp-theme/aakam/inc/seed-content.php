@@ -546,20 +546,20 @@ Bulk hiring
 Executive search
 Campus recruitment
 Recruitment process outsourcing (RPO)', 'cta' => 'Request talent' ),
-			array( 'title' => 'Training Programs', 'slug' => 'training-programs', 'icon' => 'book', 'color' => 'gold', 'text' => 'Practical, job-market-aligned training for working teams, freshers and students.', 'items' => 'Corporate training
+			array( 'title' => 'Training Programs', 'slug' => 'training-programs', 'hide_home' => true, 'icon' => 'book', 'color' => 'gold', 'text' => 'Practical, job-market-aligned training for working teams, freshers and students.', 'items' => 'Corporate training
 Soft skills & leadership
 Interview & employability skills
 Customised programs', 'cta' => 'Plan a training batch' ),
-			array( 'title' => 'HRMS Software', 'slug' => 'hrms-software', 'icon' => 'monitor', 'color' => 'deep', 'text' => 'One easy system to manage employee records, attendance, leave, payroll and performance.', 'items' => 'Employee records
+			array( 'title' => 'HRMS | CRM | Operations Tracking Software', 'slug' => 'hrms-software', 'icon' => 'monitor', 'color' => 'deep', 'text' => 'One easy system to manage employee records, attendance, leave, payroll and performance.', 'items' => 'Employee records
 Attendance & leave
 Payroll processing
 Performance tracking
 Employee self-service', 'cta' => 'Book a demo' ),
-			array( 'title' => 'Business Operations', 'slug' => 'business-operations', 'icon' => 'chart', 'color' => 'blush', 'text' => 'Make day-to-day operations measurable and efficient, from reporting to workforce planning.', 'items' => 'Process optimisation
+			array( 'title' => 'Business Operations', 'slug' => 'business-operations', 'hide_home' => true, 'icon' => 'chart', 'color' => 'blush', 'text' => 'Make day-to-day operations measurable and efficient, from reporting to workforce planning.', 'items' => 'Process optimisation
 MIS & dashboard reporting
 KPI & SLA monitoring
 Workforce planning', 'cta' => 'Talk to us' ),
-			array( 'title' => 'Business Consulting', 'slug' => 'business-consulting', 'icon' => 'briefcase', 'color' => 'ink', 'text' => 'Practical advice to plan, organise and grow your business, from startup stage to scaling up.', 'items' => 'Business planning & strategy
+			array( 'title' => 'Business Consulting', 'slug' => 'business-consulting', 'hide_home' => true, 'icon' => 'briefcase', 'color' => 'ink', 'text' => 'Practical advice to plan, organise and grow your business, from startup stage to scaling up.', 'items' => 'Business planning & strategy
 Organisation structure
 Startup & SME advisory
 Growth & expansion support', 'cta' => 'Book a consultation' ),

@@ -180,6 +180,9 @@ function aakam_seed() {
 			update_post_meta( $id, '_aakam_cta', $s['cta'] );
 			update_post_meta( $id, '_aakam_icon', $s['icon'] );
 			update_post_meta( $id, '_aakam_color', $s['color'] );
+			if ( ! empty( $s['hide_home'] ) ) {
+				update_post_meta( $id, '_aakam_hide_home', '1' );
+			}
 		}
 	}
 

@@ -28,7 +28,12 @@ get_header();
 </div>
 </section>
 
-<?php $services = aakam_get_services(); if ( $services ) : ?>
+<?php
+$services = array_filter( aakam_get_services(), function ( $s ) {
+	return '1' !== get_post_meta( $s->ID, '_aakam_hide_home', true );
+} );
+if ( $services ) :
+?>
 <section class="container section">
 <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between;margin-bottom:20px">
 <h2 class="h2"><?php esc_html_e( 'Our core services', 'aakam' ); ?></h2><a href="<?php echo esc_url( aakam_page_url( 'services' ) ); ?>" style="font-weight:800;text-decoration:none"><?php esc_html_e( 'All services →', 'aakam' ); ?></a>

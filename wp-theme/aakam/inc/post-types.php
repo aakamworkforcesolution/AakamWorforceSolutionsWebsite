@@ -74,6 +74,7 @@ function aakam_service_box( $post ) {
 	$cta   = get_post_meta( $post->ID, '_aakam_cta', true );
 	$icon  = get_post_meta( $post->ID, '_aakam_icon', true );
 	$color = get_post_meta( $post->ID, '_aakam_color', true );
+	$hide  = get_post_meta( $post->ID, '_aakam_hide_home', true );
 	?>
 	<p><label for="aakam_text"><strong><?php esc_html_e( 'Short description', 'aakam' ); ?></strong></label><br>
 	<textarea id="aakam_text" name="aakam_text" rows="3" style="width:100%"><?php echo esc_textarea( $text ); ?></textarea></p>
@@ -91,6 +92,7 @@ function aakam_service_box( $post ) {
 			<option value="<?php echo esc_attr( $k ); ?>" <?php selected( $color, $k ); ?>><?php echo esc_html( $c[0] ); ?></option>
 		<?php endforeach; ?></select></label>
 	</p>
+	<p><label><input type="checkbox" name="aakam_hide_home" value="1" <?php checked( $hide, '1' ); ?>> <?php esc_html_e( 'Hide this service from the Home page (it still shows on the Services page, footer and contact form)', 'aakam' ); ?></label></p>
 	<p class="description"><?php esc_html_e( 'Use "Order" in the Page Attributes box to change the order services appear in (lowest first).', 'aakam' ); ?></p>
 	<?php
 }
@@ -144,6 +146,7 @@ add_action( 'save_post', function ( $post_id, $post ) {
 		update_post_meta( $post_id, '_aakam_text', sanitize_textarea_field( wp_unslash( $_POST['aakam_text'] ?? '' ) ) );
 		update_post_meta( $post_id, '_aakam_items', sanitize_textarea_field( wp_unslash( $_POST['aakam_items'] ?? '' ) ) );
 		update_post_meta( $post_id, '_aakam_cta', sanitize_text_field( wp_unslash( $_POST['aakam_cta'] ?? '' ) ) );
+		update_post_meta( $post_id, '_aakam_hide_home', empty( $_POST['aakam_hide_home'] ) ? '' : '1' );
 		$icon  = sanitize_key( wp_unslash( $_POST['aakam_icon'] ?? '' ) );
 		$color = sanitize_key( wp_unslash( $_POST['aakam_color'] ?? '' ) );
 		update_post_meta( $post_id, '_aakam_icon', array_key_exists( $icon, aakam_icon_choices() ) ? $icon : 'briefcase' );
