@@ -1,6 +1,6 @@
 # 🤝 Aakam Workforce Solution Website
 
-A custom WordPress theme I designed and developed for **Aakam Workforce Solution**, a workforce company in Chennai offering B2B services, recruitment, training, HRMS software, business operations and business consulting. The client runs the whole site from WordPress with no coding: they publish blogs, edit pages, services and FAQs, and read enquiries, and every change is live on the website straight away.
+A custom WordPress theme I designed and developed for **Aakam Workforce Solution**, a workforce company in Chennai offering B2B services, recruitment, training, HRMS, CRM and operations tracking software, business operations and business consulting. The client runs the whole site from WordPress with no coding: they publish blogs, edit pages, services and FAQs, and read enquiries, and every change is live on the website straight away.
 
 ## 🚀 Live Website
 
@@ -52,8 +52,10 @@ I built this project end to end as the developer:
 ## ✨ Features
 
 - 🎨 Clean white, brown and yellow design based on the Aakam logo, with the Plus Jakarta Sans font
-- 🧩 6 services: B2B Services, Recruitment & Staffing, Training Programs, HRMS Software, Business Operations, Business Consulting
+- 🧩 6 services: B2B Services, Recruitment & Staffing, Training Programs, HRMS | CRM | Operations Tracking Software, Business Operations, Business Consulting
+- 🏠 Home page shows the 3 main services (B2B, Recruitment and HRMS); the Services page shows all 6
 - 📝 Services and FAQs are their own sections in wp-admin, so the client adds, edits or reorders them without touching page layouts
+- ☑️ A "Hide from the Home page" tickbox on each service, so the client picks which boxes the Home page shows
 - 🔢 Service order controlled from WordPress and used everywhere: Home, Services page, footer and the contact form
 - 👥 "Who we serve" section for startups, SMEs, corporates, schools and colleges
 - ❓ FAQ section on the Home page with category filter buttons (General, Job seekers, Contact & support)
@@ -85,6 +87,7 @@ Everything is done in WordPress, no code needed:
 | Write, edit, schedule or delete a blog | Posts |
 | Edit page text and images | Pages |
 | Add, edit or reorder services | Services |
+| Choose which services show on the Home page | Services → edit a service → "Hide this service from the Home page" |
 | Add or edit FAQs | FAQs |
 | Read contact form enquiries | Enquiries |
 | Change phone, WhatsApp, email, address or social links | Appearance → Customize → Aakam settings → Contact details |
